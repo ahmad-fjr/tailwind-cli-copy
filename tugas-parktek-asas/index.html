@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rimbun</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {theme:{extend:{colors:{forest:'#173f35',cream:'#f6f5ef'},fontFamily:{sans:['DM Sans'],display:['Playfair Display']}}}}
+  </script>
+</head>
+<body class="bg-cream font-sans text-forest">
+  <header class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
+    <a href="#" class="text-xl font-bold">rimbun<span class="text-[#78966b]">.</span></a>
+    <nav class="hidden gap-6 text-sm sm:flex"><a href="#tentang">Tentang</a><a href="#paket">Paket</a></nav>
+    <a href="#paket" class="rounded-full bg-forest px-4 py-2 text-sm text-white">Mulai</a>
+  </header>
+
+  <main>
+    <section class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-10 md:grid-cols-2">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-widest text-[#78966b]">Kebun untuk pemula</p>
+        <h1 class="mt-3 font-display text-5xl leading-tight">Kebun kecil,<br><em>bahagia besar.</em></h1>
+        <p class="mt-5 max-w-md leading-7 text-forest/70">Belajar menanam di rumah tanpa ribet. Kami siapkan bibit, media tanam, dan panduan.</p>
+        <a href="#paket" class="mt-7 inline-block rounded-full bg-forest px-6 py-3 text-sm font-bold text-white">Lihat paket →</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80" alt="Tanaman di kebun rumah" class="h-96 w-full rounded-3xl object-cover">
+    </section>
+
+    <section id="tentang" class="bg-[#e9ede2] py-12">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 class="font-display text-3xl">Nggak perlu punya halaman luas.</h2>
+        <p class="mt-4 max-w-2xl leading-7 text-forest/70">Sudut jendela atau balkon pun bisa jadi kebun kecil. Mulai pelan, nikmati prosesnya.</p>
+      </div>
+    </section>
+
+    <section id="paket" class="mx-auto max-w-6xl px-5 py-16">
+      <h2 class="mb-8 font-display text-3xl">Pilih paket kebun</h2>
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="rounded-2xl border p-4">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=80" alt="Tanaman herbal" class="h-52 w-full rounded-xl object-cover">
+          <h3 class="mt-4 font-display text-xl">Herb Starter</h3><p class="mt-2 text-sm text-forest/70">Basil dan mint untuk dapur.</p>
+          <div class="mt-4 flex justify-between"><b>Rp49.000</b><a href="mailto:halo@rimbun.id">Pesan →</a></div>
+        </article>
+        <article class="rounded-2xl border p-4">
+          <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=700&q=80" alt="Tanaman hias" class="h-52 w-full rounded-xl object-cover">
+          <h3 class="mt-4 font-display text-xl">Daun Bahagia</h3><p class="mt-2 text-sm text-forest/70">Tanaman hias untuk rumah.</p>
+          <div class="mt-4 flex justify-between"><b>Rp69.000</b><a href="mailto:halo@rimbun.id">Pesan →</a></div>
+        </article>
+        <article class="rounded-2xl border p-4">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=80" alt="Bibit sayur" class="h-52 w-full rounded-xl object-cover">
+          <h3 class="mt-4 font-display text-xl">Sayur Seru</h3><p class="mt-2 text-sm text-forest/70">Paket bibit untuk pemula.</p>
+          <div class="mt-4 flex justify-between"><b>Rp59.000</b><a href="mailto:halo@rimbun.id">Pesan →</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t px-5 py-6 text-center text-sm text-forest/60">© 2025 Rimbun</footer>
+</body>
+</html>
